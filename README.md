@@ -21,13 +21,13 @@ Looking for design engineer roles in NYC.
 
 | Project | What it is | Stack |
 |---|---|---|
-| [MOPTOP Universal capstone](https://github.com/Cornelia1425/capstone) | Class-booking web app with student login and a weekly calendar for each teacher. Flatiron School capstone, 2024 | React, Flask, SQLAlchemy |
+| [MOPTOP Universal booking app](https://github.com/Cornelia1425/capstone) | Class-booking web app with student login and a weekly calendar for each teacher. Flatiron School bootcamp final project, 2024 | React, Flask, SQLAlchemy |
 
 ### Hackathons
 
-| Year | Event | Project | Result |
-|---|---|---|---|
-| 2025 | Solana Skyline Consumer Summer Hackathon, NYC | [Sector77](https://github.com/Cornelia1425/sector77) ([open](https://sector77.vercel.app)) | Prize winner |
+| Year | Event | Project | Result | Live |
+|---|---|---|---|---|
+| 2025 | Solana Skyline Consumer Summer Hackathon, NYC | [Sector77](https://github.com/Cornelia1425/sector77) | Prize winner | [open](https://sector77.vercel.app) |
 
 ### Skills
 
