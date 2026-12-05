@@ -4,7 +4,6 @@ Design engineer in New York. I design and build front end, mostly 3D and interac
 
 I trained as an architect (M.Arch) and moved into code. I use Cursor and Claude Code every day to prototype.
 
-Looking for design engineer roles in NYC.
 
 ### Selected work
 
